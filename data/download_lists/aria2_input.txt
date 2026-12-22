@@ -1,0 +1,28 @@
+https://files.cryoetdataportal.cziscience.com/10426/tomo155/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo155.mrc
+  out=10426_tomo155.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo156/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo156.mrc
+  out=10426_tomo156.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo153/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo153.mrc
+  out=10426_tomo153.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo154/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo154.mrc
+  out=10426_tomo154.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo157/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo157.mrc
+  out=10426_tomo157.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo158/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo158.mrc
+  out=10426_tomo158.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo161/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo161.mrc
+  out=10426_tomo161.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo164/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo164.mrc
+  out=10426_tomo164.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo30/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo30.mrc
+  out=10426_tomo30.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo307/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo307.mrc
+  out=10426_tomo307.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo34/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo34.mrc
+  out=10426_tomo34.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo4/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo4.mrc
+  out=10426_tomo4.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo43/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo43.mrc
+  out=10426_tomo43.mrc
+https://files.cryoetdataportal.cziscience.com/10426/tomo47/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo47.mrc
+  out=10426_tomo47.mrc

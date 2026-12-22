@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+/scratch/
+/logs/
+/jobs/
+/runs/*
+!/runs/*.json
+*.pt
+*.mrc

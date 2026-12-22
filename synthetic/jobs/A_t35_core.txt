@@ -1,0 +1,5 @@
+t35 0 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+t35 1 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+t35 2 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+t35 3 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+t35 5 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50

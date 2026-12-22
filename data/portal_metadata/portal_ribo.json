@@ -1,0 +1,866 @@
+[
+ {
+  "ds": 10302,
+  "nruns_ann": 1811,
+  "title": "In situ cryo-ET dataset of Chlamydomonas reinhardtii prepared using cryo-plasmaFIB milling - Full Dataset",
+  "org": "Chlamydomonas reinhardtii",
+  "dep": 10300,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 1811
+    }
+   ]
+  },
+  "methods": {
+   "automated": 1811
+  },
+  "gt": {
+   "false": 1811
+  },
+  "names": {
+   "ribosome": 1811
+  },
+  "ann_dep": {
+   "10314": 1811
+  },
+  "am": {
+   "Convolutional neural network trained on manually annotated i": 1811
+  }
+ },
+ {
+  "ds": 10446,
+  "nruns_ann": 364,
+  "title": "CZII - CryoET Object Identification Challenge - Private Test Dataset",
+  "org": "not_reported",
+  "dep": 10310,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 364
+    }
+   ]
+  },
+  "methods": {
+   "automated": 4321,
+   "hybrid": 364
+  },
+  "gt": {
+   "false": 4321,
+   "true": 364
+  },
+  "names": {
+   "cytosolic ribosome": 4685
+  },
+  "ann_dep": {
+   "10321": 363,
+   "10324": 364,
+   "10325": 364,
+   "10310": 364,
+   "10322": 364,
+   "10327": 363,
+   "10323": 364,
+   "10328": 364,
+   "10320": 364,
+   "10326": 364,
+   "10319": 364,
+   "10358": 683
+  },
+  "am": {
+   "Ensembled 3D UNets with ResNet101 backbone using EMA and dim": 363,
+   "Custom-simulated pretraining with FocalTversky++ loss.": 364,
+   "3D U-Net ensemble with Gaussian heatmaps and heavily weighte": 364,
+   "hybrid curation using CellCanvas, copick, slabpick, deepfind": 364,
+   "Heatmap-based 2.5D UNets with weighted MSE and TensorRT acce": 364,
+   "3D ConvNeXt segmentation with reduced kernel sizes and adjus": 363,
+   "Compact DeepFinder-inspired 3D-CNN with optimized cross-entr": 364,
+   "Ensembled 3D UNets with KL-divergence based particle separat": 364,
+   "Segmentation models with stable normalization and extensive ": 364,
+   "Ensembled U-Net model soups with large inference patches and": 364,
+   "Ensemble of segmentation and detection networks with feature": 364,
+   "Automated particle detection with Octopi, a self-configuring": 319,
+   "Automated particle detection with TopCup, an open re-impleme": 364
+  }
+ },
+ {
+  "ds": 10490,
+  "nruns_ann": 300,
+  "title": "CryoETSim general subset - simulated cryo-electron tomograms of cellular molecular crowding",
+  "org": "not_reported",
+  "dep": 10348,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 300
+    }
+   ]
+  },
+  "methods": {
+   "simulated": 366
+  },
+  "gt": {
+   "true": 366
+  },
+  "names": {
+   "80S ribosome with HCV-IRES": 300,
+   "Human mitochondrial ribosome assembly intermediate": 64,
+   "Yeast mitochondrial ribosome": 2
+  },
+  "ann_dep": {
+   "10348": 366
+  },
+  "am": {
+   "Simulated particles split from the lumped ground-truth insta": 366
+  }
+ },
+ {
+  "ds": 10442,
+  "nruns_ann": 262,
+  "title": "CryoET of near-minimal cells Mycoplasma mycoides JCVI-Syn3A for the development of subtomogram averaging pipelines",
+  "org": "Mycoplasma mycoides subsp. capri str. GM12",
+  "dep": 10312,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 262
+    }
+   ]
+  },
+  "methods": {
+   "automated": 262
+  },
+  "gt": {
+   "false": 262
+  },
+  "names": {
+   "cytosolic ribosome": 262
+  },
+  "ann_dep": {
+   "10312": 262
+  },
+  "am": {
+   "2D-slab-based template picking + 2D class average": 262
+  }
+ },
+ {
+  "ds": 10007,
+  "nruns_ann": 251,
+  "title": "S. cerevisiae",
+  "org": "Saccharomyces cerevisiae",
+  "dep": 10007,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 270
+    }
+   ]
+  },
+  "methods": {
+   "automated": 251
+  },
+  "gt": {
+   "false": 251
+  },
+  "names": {
+   "cytosolic ribosome": 251
+  },
+  "ann_dep": {
+   "10007": 251
+  },
+  "am": {
+   "crYOLO picking": 251
+  }
+ },
+ {
+  "ds": 10468,
+  "nruns_ann": 196,
+  "title": "CZII 2-protein phantom (version 1.0) with defocus-based imaging",
+  "org": "not_reported",
+  "dep": 10341,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 197
+    }
+   ]
+  },
+  "methods": {
+   "automated": 137,
+   "hybrid": 195,
+   "manual": 1
+  },
+  "gt": {
+   "false": 332,
+   "true": 1
+  },
+  "names": {
+   "cytosolic ribosome": 333
+  },
+  "ann_dep": {
+   "10341": 333
+  },
+  "am": {
+   "octopi prediction": 137,
+   "octopi prediction + slabpick + py2rely 2D classification + m": 195,
+   "manual particle selection": 1
+  }
+ },
+ {
+  "ds": 10445,
+  "nruns_ann": 121,
+  "title": "CZII - CryoET Object Identification Challenge - Public Test Dataset",
+  "org": "not_reported",
+  "dep": 10310,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 121
+    }
+   ]
+  },
+  "methods": {
+   "automated": 1440,
+   "hybrid": 121
+  },
+  "gt": {
+   "false": 1440,
+   "true": 121
+  },
+  "names": {
+   "cytosolic ribosome": 1561
+  },
+  "ann_dep": {
+   "10319": 121,
+   "10310": 121,
+   "10320": 121,
+   "10321": 121,
+   "10324": 121,
+   "10358": 230,
+   "10322": 121,
+   "10323": 121,
+   "10325": 121,
+   "10326": 121,
+   "10327": 121,
+   "10328": 121
+  },
+  "am": {
+   "Ensemble of segmentation and detection networks with feature": 121,
+   "hybrid curation using CellCanvas, copick, slabpick, deepfind": 121,
+   "Segmentation models with stable normalization and extensive ": 121,
+   "Ensembled 3D UNets with ResNet101 backbone using EMA and dim": 121,
+   "Custom-simulated pretraining with FocalTversky++ loss.": 121,
+   "Automated particle detection with Octopi, a self-configuring": 109,
+   "Automated particle detection with TopCup, an open re-impleme": 121,
+   "Heatmap-based 2.5D UNets with weighted MSE and TensorRT acce": 121,
+   "Compact DeepFinder-inspired 3D-CNN with optimized cross-entr": 121,
+   "3D U-Net ensemble with Gaussian heatmaps and heavily weighte": 121,
+   "Ensembled U-Net model soups with large inference patches and": 121,
+   "3D ConvNeXt segmentation with reduced kernel sizes and adjus": 121,
+   "Ensembled 3D UNets with KL-divergence based particle separat": 121
+  }
+ },
+ {
+  "ds": 10469,
+  "nruns_ann": 110,
+  "title": "CZII 2-protein phantom (version 1.0) with the Volta Phase Plate",
+  "org": "not_reported",
+  "dep": 10341,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 115
+    }
+   ]
+  },
+  "methods": {
+   "hybrid": 220
+  },
+  "gt": {
+   "false": 220
+  },
+  "names": {
+   "cytosolic ribosome": 220
+  },
+  "ann_dep": {
+   "10341": 220
+  },
+  "am": {
+   "octopi prediction + slabpick + py2rely 2D classification + m": 220
+  }
+ },
+ {
+  "ds": 10004,
+  "nruns_ann": 100,
+  "title": "C. Elegans from Serial Lift-Out \u2013 Sampling the Molecular Anatomy of Whole Organisms",
+  "org": "Caenorhabditis elegans",
+  "dep": 10004,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 100
+    }
+   ]
+  },
+  "methods": {
+   "automated": 100
+  },
+  "gt": {
+   "false": 100
+  },
+  "names": {
+   "cytosolic ribosome": 100
+  },
+  "ann_dep": {
+   "10004": 100
+  },
+  "am": {
+   "Template matching + 2D classification filtering": 100
+  }
+ },
+ {
+  "ds": 10432,
+  "nruns_ann": 71,
+  "title": "Plasma membranes isolated by unroofing - Grid 07",
+  "org": "Homo sapiens",
+  "dep": 10306,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 71
+    }
+   ]
+  },
+  "methods": {
+   "automated": 137
+  },
+  "gt": {
+   "false": 137
+  },
+  "names": {
+   "membrane bound ribosome": 66,
+   "cytosolic ribosome": 71
+  },
+  "ann_dep": {
+   "10358": 137
+  },
+  "am": {
+   "Automated particle detection with Octopi, a self-configuring": 137
+  }
+ },
+ {
+  "ds": 10003,
+  "nruns_ann": 65,
+  "title": "70S ribosome with chloramphenicol",
+  "org": "Mycoplasmoides pneumoniae M129",
+  "dep": 10003,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 65
+    }
+   ]
+  },
+  "methods": {
+   "hybrid": 65
+  },
+  "gt": {
+   "true": 65
+  },
+  "names": {
+   "cytosolic ribosome": 65
+  },
+  "ann_dep": {
+   "10003": 65
+  },
+  "am": {
+   "Template matching + manual filtering + 3D classification fil": 65
+  }
+ },
+ {
+  "ds": 10492,
+  "nruns_ann": 50,
+  "title": "CryoETSim minimal-bacterium subset - simulated cryo-electron tomograms of bacterial transcription/translation",
+  "org": "not_reported",
+  "dep": 10348,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 50
+    }
+   ]
+  },
+  "methods": {
+   "simulated": 549
+  },
+  "gt": {
+   "true": 549
+  },
+  "names": {
+   "small ribosomal subunit with tetracycline, edeine and IF3": 50,
+   "70S ribosome": 300,
+   "Mycoplasma pneumoniae 30S subunit of ribosome": 50,
+   "large ribosomal subunit": 99,
+   "small ribosomal subunit": 50
+  },
+  "ann_dep": {
+   "10348": 549
+  },
+  "am": {
+   "Per-voxel ground-truth semantic mask generated by the cryo-T": 549
+  }
+ },
+ {
+  "ds": 10431,
+  "nruns_ann": 44,
+  "title": "Plasma membranes isolated by unroofing - Grid 06",
+  "org": "Homo sapiens",
+  "dep": 10306,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 87
+    }
+   ]
+  },
+  "methods": {
+   "automated": 44
+  },
+  "gt": {
+   "false": 44
+  },
+  "names": {
+   "membrane bound ribosome": 44
+  },
+  "ann_dep": {
+   "10358": 44
+  },
+  "am": {
+   "Automated particle detection with Octopi, a self-configuring": 44
+  }
+ },
+ {
+  "ds": 10426,
+  "nruns_ann": 38,
+  "title": "Plasma membranes isolated by unroofing - Grid 01",
+  "org": "Homo sapiens",
+  "dep": 10306,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 38
+    }
+   ]
+  },
+  "methods": {
+   "manual": 6,
+   "automated": 114
+  },
+  "gt": {
+   "true": 6,
+   "false": 114
+  },
+  "names": {
+   "cytosolic ribosome": 82,
+   "membrane bound ribosome": 38
+  },
+  "ann_dep": {
+   "10333": 44,
+   "10358": 76
+  },
+  "am": {
+   "manual particle picking using the copick-toolkit": 6,
+   "octopi particle prediction \u2192 RELION 5 subtomogram averaging ": 38,
+   "Automated particle detection with Octopi, a self-configuring": 76
+  }
+ },
+ {
+  "ds": 10441,
+  "nruns_ann": 27,
+  "title": "CZII - CryoET Object Identification Challenge - Simulated Training Data",
+  "org": "not_reported",
+  "dep": 10310,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 27
+    }
+   ]
+  },
+  "methods": {
+   "simulated": 27
+  },
+  "gt": {
+   "true": 27
+  },
+  "names": {
+   "cytosolic ribosome": 27
+  },
+  "ann_dep": {
+   "10310": 27
+  },
+  "am": {
+   "polnet-simulated ground truth": 27
+  }
+ },
+ {
+  "ds": 10439,
+  "nruns_ann": 27,
+  "title": "CZ Imaging Institute simulated dataset 1",
+  "org": "not_reported",
+  "dep": 10309,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 27
+    }
+   ]
+  },
+  "methods": {
+   "simulated": 27
+  },
+  "gt": {
+   "true": 27
+  },
+  "names": {
+   "cytosolic ribosome": 27
+  },
+  "ann_dep": {
+   "10309": 27
+  },
+  "am": {
+   "polnet-simulated ground truth": 27
+  }
+ },
+ {
+  "ds": 10435,
+  "nruns_ann": 24,
+  "title": "Plasma membranes isolated by unroofing - Grid 10",
+  "org": "Homo sapiens",
+  "dep": 10306,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 24
+    }
+   ]
+  },
+  "methods": {
+   "automated": 48
+  },
+  "gt": {
+   "false": 48
+  },
+  "names": {
+   "cytosolic ribosome": 24,
+   "membrane bound ribosome": 24
+  },
+  "ann_dep": {
+   "10358": 48
+  },
+  "am": {
+   "Automated particle detection with Octopi, a self-configuring": 48
+  }
+ },
+ {
+  "ds": 10427,
+  "nruns_ann": 22,
+  "title": "Plasma membranes isolated by unroofing - Grid 02",
+  "org": "Homo sapiens",
+  "dep": 10306,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 22
+    }
+   ]
+  },
+  "methods": {
+   "automated": 37
+  },
+  "gt": {
+   "false": 37
+  },
+  "names": {
+   "cytosolic ribosome": 22,
+   "membrane bound ribosome": 15
+  },
+  "ann_dep": {
+   "10358": 37
+  },
+  "am": {
+   "Automated particle detection with Octopi, a self-configuring": 37
+  }
+ },
+ {
+  "ds": 10008,
+  "nruns_ann": 20,
+  "title": "Hydrogen-dependent CO2 reductase",
+  "org": "Thermoanaerobacter kivui",
+  "dep": 10008,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 20
+    }
+   ]
+  },
+  "methods": {
+   "hybrid": 20
+  },
+  "gt": {
+   "true": 20
+  },
+  "names": {
+   "cytosolic ribosome": 20
+  },
+  "ann_dep": {
+   "10008": 20
+  },
+  "am": {
+   "Template matching + manual filtering + 3D classification fil": 20
+  }
+ },
+ {
+  "ds": 10433,
+  "nruns_ann": 20,
+  "title": "Plasma membranes isolated by unroofing - Grid 08",
+  "org": "Homo sapiens",
+  "dep": 10306,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 20
+    }
+   ]
+  },
+  "methods": {
+   "automated": 39
+  },
+  "gt": {
+   "false": 39
+  },
+  "names": {
+   "cytosolic ribosome": 20,
+   "membrane bound ribosome": 19
+  },
+  "ann_dep": {
+   "10358": 39
+  },
+  "am": {
+   "Automated particle detection with Octopi, a self-configuring": 39
+  }
+ },
+ {
+  "ds": 10454,
+  "nruns_ann": 19,
+  "title": "CryoLens - simulated training data",
+  "org": "not_reported",
+  "dep": 10335,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 200
+    }
+   ]
+  },
+  "methods": {
+   "simulated": 19
+  },
+  "gt": {
+   "true": 19
+  },
+  "names": {
+   "mitochondrial ribosome": 19
+  },
+  "ann_dep": {
+   "10335": 19
+  },
+  "am": {
+   "polnet-simulated ground truth": 19
+  }
+ },
+ {
+  "ds": 10301,
+  "nruns_ann": 18,
+  "title": "In situ cryo-ET dataset of Chlamydomonas reinhardtii prepared using cryo-plasmaFIB milling",
+  "org": "Chlamydomonas reinhardtii",
+  "dep": 10300,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 18
+    }
+   ]
+  },
+  "methods": {
+   "hybrid": 15,
+   "automated": 18
+  },
+  "gt": {
+   "true": 15,
+   "false": 18
+  },
+  "names": {
+   "cytosolic ribosome": 15,
+   "ribosome": 18
+  },
+  "ann_dep": {
+   "10300": 15,
+   "10314": 18
+  },
+  "am": {
+   "Template matching + manual filtering + 3D classification fil": 15,
+   "Convolutional neural network trained on manually annotated i": 18
+  }
+ },
+ {
+  "ds": 10477,
+  "nruns_ann": 12,
+  "title": "Cryo-electron tomography of centrosomes in C. elegans embryonic cells",
+  "org": "Caenorhabditis elegans",
+  "dep": 10345,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 12
+    }
+   ]
+  },
+  "methods": {
+   "hybrid": 12
+  },
+  "gt": {
+   "true": 12
+  },
+  "names": {
+   "cytosolic ribosome": 12
+  },
+  "ann_dep": {
+   "10345": 12
+  },
+  "am": {
+   "Ribosomes were segmented using DeePiCt with the model ribo_m": 12
+  }
+ },
+ {
+  "ds": 10000,
+  "nruns_ann": 10,
+  "title": "S. pombe cells with defocus",
+  "org": "Schizosaccharomyces pombe 972h-",
+  "dep": 10000,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 10
+    }
+   ]
+  },
+  "methods": {
+   "hybrid": 10
+  },
+  "gt": {
+   "true": 10
+  },
+  "names": {
+   "cytosolic ribosome": 10
+  },
+  "ann_dep": {
+   "10000": 10
+  },
+  "am": {
+   "Cumulative template-matching trained 2D CNN predictions + vi": 10
+  }
+ },
+ {
+  "ds": 10001,
+  "nruns_ann": 10,
+  "title": "S. pombe cells from Volta Phase Plate",
+  "org": "Schizosaccharomyces pombe 972h-",
+  "dep": 10000,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 10
+    }
+   ]
+  },
+  "methods": {
+   "hybrid": 10
+  },
+  "gt": {
+   "true": 10
+  },
+  "names": {
+   "cytosolic ribosome": 10
+  },
+  "ann_dep": {
+   "10000": 10
+  },
+  "am": {
+   "Cumulative template-matching trained 2D CNN predictions + vi": 10
+  }
+ },
+ {
+  "ds": 10440,
+  "nruns_ann": 7,
+  "title": "CZII - CryoET Object Identification Challenge - Experimental Training Data",
+  "org": "not_reported",
+  "dep": 10310,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 7
+    }
+   ]
+  },
+  "methods": {
+   "hybrid": 7,
+   "automated": 14
+  },
+  "gt": {
+   "true": 7,
+   "false": 14
+  },
+  "names": {
+   "cytosolic ribosome": 21
+  },
+  "ann_dep": {
+   "10310": 7,
+   "10358": 14
+  },
+  "am": {
+   "hybrid curation using CellCanvas, copick, slabpick, deepfind": 7,
+   "Automated particle detection with Octopi, a self-configuring": 7,
+   "Automated particle detection with TopCup, an open re-impleme": 7
+  }
+ },
+ {
+  "ds": 10456,
+  "nruns_ann": 1,
+  "title": "CryoET of NPC1-Deficient Human HEK293T Cells with Annotations for Multiple Cellular Features",
+  "org": "Homo sapiens",
+  "dep": 10337,
+  "total_runs": {
+   "aggregate": [
+    {
+     "count": 41
+    }
+   ]
+  },
+  "methods": {
+   "automated": 1
+  },
+  "gt": {
+   "false": 1
+  },
+  "names": {
+   "cytosolic ribosome": 1
+  },
+  "ann_dep": {
+   "10337": 1
+  },
+  "am": {
+   "octopi prediction + 2D/3D refinement in RELION 5 + 3D classi": 1
+  }
+ }
+]

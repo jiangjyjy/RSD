@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="RSD">
+<title>RSD</title>
+<g transform="translate(0,0) scale(1.0)">
+<circle cx="64" cy="64" r="56" fill="#16233A"/>
+<path d="M64,64 L96.63,22.24 A53,53 0 0 1 96.63,105.76 Z M64,64 L31.37,105.76 A53,53 0 0 1 31.37,22.24 Z" fill="#5B97DC" opacity="1.0"/>
+<path d="M64,64 L112.42,42.44 A53,53 0 0 1 112.42,85.56 Z M64,64 L15.58,85.56 A53,53 0 0 1 15.58,42.44 Z" fill="#F2944B" opacity="1.0"/>
+<circle cx="31" cy="64" r="6" fill="#16233A"/>
+<circle cx="97" cy="64" r="6" fill="#16233A"/>
+<circle cx="64" cy="64" r="8.5" fill="#16233A"/>
+<circle cx="64" cy="64" r="4.6" fill="#8DB8EA"/>
+<circle cx="64" cy="64" r="56" fill="none" stroke="#8DB8EA" stroke-width="5"/>
+</g>
+</svg>

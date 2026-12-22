@@ -1,0 +1,4 @@
+t35 0 rsd_cube,rsd_remask,rsd_rev,rsd_sym,rsd_noavg,rsd_pid0,rsd_pid100,rsd_noU
+t35 1 rsd_cube,rsd_remask,rsd_rev,rsd_sym,rsd_noavg,rsd_pid0,rsd_pid100,rsd_noU
+t35 2 rsd_cube,rsd_remask,rsd_rev,rsd_sym,rsd_noavg,rsd_pid0,rsd_pid100,rsd_noU
+t35 2 rsd_pid50+conf

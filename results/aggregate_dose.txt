@@ -1,0 +1,21 @@
+
+=== dose: seeds [0, 1, 2]
+arm                      src            dose             dev         tgt TTA         dev TTA
+pre          0.775±0.027(n3) 0.000±0.000(n3) 0.000±0.001(n3) 0.000±0.000(n3) 0.002±0.002(n3)
+rsd          0.783±0.019(n3) 0.000±0.000(n3) 0.000±0.000(n3) 0.000±0.000(n3) 0.000±0.000(n3)
+mt           0.777±0.029(n3) 0.000±0.000(n3) 0.000±0.000(n3) 0.000±0.000(n3) 0.001±0.001(n3)
+sup          0.784±0.018(n3) 0.000±0.000(n3) 0.000±0.000(n3) 0.000±0.000(n3) 0.000±0.001(n3)
+rsd_boost    0.815±0.015(n3) 0.537±0.038(n3) 0.480±0.032(n3) 0.577±0.040(n3) 0.489±0.025(n3)
+rsd_noU      0.787±0.004(n3) 0.514±0.020(n3) 0.450±0.027(n3) 0.548±0.010(n3) 0.489±0.019(n3)
+-- paired: rsd minus baseline on target test (plain); mean d, sd, wins/n, t-test p, Wilcoxon p
+   vs pre          -0.0001 sd 0.0002 wins 0/3 p_t=0.423 p_w=nan
+   vs mt           +0.0000 sd 0.0000 wins 0/3 p_t=nan p_w=nan
+   vs sup          +0.0000 sd 0.0000 wins 0/3 p_t=nan p_w=nan
+   vs rsd_boost    -0.5370 sd 0.0385 wins 0/3 p_t=0.002 p_w=nan
+   vs rsd_noU      -0.5135 sd 0.0202 wins 0/3 p_t=0.001 p_w=nan
+-- paired: rsd minus baseline on target test (tta); mean d, sd, wins/n, t-test p, Wilcoxon p
+   vs pre          +0.0000 sd 0.0000 wins 0/3 p_t=nan p_w=nan
+   vs mt           +0.0000 sd 0.0000 wins 0/3 p_t=nan p_w=nan
+   vs sup          -0.0000 sd 0.0000 wins 0/3 p_t=0.423 p_w=nan
+   vs rsd_boost    -0.5766 sd 0.0402 wins 0/3 p_t=0.002 p_w=nan
+   vs rsd_noU      -0.5478 sd 0.0098 wins 0/3 p_t=0.000 p_w=nan

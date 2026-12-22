@@ -1,0 +1,3 @@
+asym 0 pre,sup,mt,fixmatch,rsd_pid50
+asym 1 pre,sup,mt,fixmatch,rsd_pid50
+asym 2 pre,sup,mt,fixmatch,rsd_pid50

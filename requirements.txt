@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+mrcfile
+torch>=2.0
+pytest
+# synthetic study only
+# jax
+# optax

@@ -1,0 +1,5 @@
+t35 0 pre,rsd_cube,rsd_remask,rsd_rev,rsd_sym,rsd_noavg
+t35 1 pre,rsd_cube,rsd_remask,rsd_rev,rsd_sym,rsd_noavg
+t35 2 pre,rsd_cube,rsd_remask,rsd_rev,rsd_sym,rsd_noavg
+t35 3 pre,rsd_cube,rsd_remask,rsd_rev,rsd_sym,rsd_noavg
+t35 4 pre,rsd_cube,rsd_remask,rsd_rev,rsd_sym,rsd_noavg

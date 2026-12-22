@@ -1,0 +1,1880 @@
+{
+ "10445_TS_101_5": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_101_5",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_101_5/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_101_5.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 18939,
+  "tilt": [
+   -45.03,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_101_5/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 69314,
+   "n": 35,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_112_6": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_112_6",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_112_6/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_112_6.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 18987,
+  "tilt": [
+   -45.05,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_112_6/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 70009,
+   "n": 39,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_27_7": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_27_7",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_27_7/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_27_7.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19071,
+  "tilt": [
+   -45.04,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_27_7/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 71222,
+   "n": 22,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_31_8": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_31_8",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_31_8/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_31_8.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19083,
+  "tilt": [
+   -45.06,
+   44.94
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_31_8/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 71399,
+   "n": 45,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_58_9": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_58_9",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_58_9/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_58_9.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19147,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_58_9/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 72309,
+   "n": 58,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_65_4": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_65_4",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_65_4/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_65_4.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19187,
+  "tilt": [
+   -45.03,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_65_4/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 72894,
+   "n": 93,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_65_9": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_65_9",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_65_9/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_65_9.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19195,
+  "tilt": [
+   -45.03,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_65_9/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 73004,
+   "n": 58,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_68_4": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_68_4",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_68_4/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_68_4.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19215,
+  "tilt": [
+   -45.04,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_68_4/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 73281,
+   "n": 60,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10440_TS_6_4": {
+  "group": "czii",
+  "dataset": 10440,
+  "run": "TS_6_4",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10440/TS_6_4/Reconstructions/VoxelSpacing10.012/Tomograms/101/TS_6_4.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 17024,
+  "tilt": [
+   -45.07,
+   44.93
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10440/TS_6_4/Reconstructions/VoxelSpacing10.012/Annotations/103/cytosolic_ribosome-2.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 31980,
+   "n": 74,
+   "method": "hybrid",
+   "ann_vs": 10.012
+  }
+ },
+ "10445_TS_71_7": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_71_7",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_71_7/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_71_7.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19239,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_71_7/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 73626,
+   "n": 64,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_76_8": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_76_8",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_76_8/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_76_8.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19267,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_76_8/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 74036,
+   "n": 59,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_87_4": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_87_4",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_87_4/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_87_4.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19319,
+  "tilt": [
+   -45.05,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_87_4/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 74794,
+   "n": 39,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_91_7": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_91_7",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_91_7/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_91_7.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19359,
+  "tilt": [
+   -45.05,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_91_7/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 75380,
+   "n": 64,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_94_5": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_94_5",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_94_5/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_94_5.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19379,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_94_5/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 75663,
+   "n": 94,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_96_9": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_96_9",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_96_9/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_96_9.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19395,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_96_9/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 75898,
+   "n": 64,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10440_TS_99_9": {
+  "group": "czii",
+  "dataset": 10440,
+  "run": "TS_99_9",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10440/TS_99_9/Reconstructions/VoxelSpacing10.012/Tomograms/101/TS_99_9.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 17040,
+  "tilt": [
+   -45.02,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10440/TS_99_9/Reconstructions/VoxelSpacing10.012/Annotations/103/cytosolic_ribosome-2.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 32004,
+   "n": 65,
+   "method": "hybrid",
+   "ann_vs": 10.012
+  }
+ },
+ "10445_TS_109_5": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_109_5",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_109_5/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_109_5.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 18979,
+  "tilt": [
+   -45.04,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_109_5/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 69891,
+   "n": 62,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_45_1": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_45_1",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_45_1/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_45_1.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19107,
+  "tilt": [
+   -45.07,
+   44.92
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_45_1/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 71738,
+   "n": 62,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_30_2": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_30_2",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_30_2/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_30_2.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19079,
+  "tilt": [
+   -45.05,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_30_2/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 71340,
+   "n": 42,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_74_3": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_74_3",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_74_3/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_74_3.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19251,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_74_3/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 73802,
+   "n": 46,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_109_3": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_109_3",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_109_3/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_109_3.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 18975,
+  "tilt": [
+   -45.04,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_109_3/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 69833,
+   "n": 47,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_13_9": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_13_9",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_13_9/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_13_9.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19015,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_13_9/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 70408,
+   "n": 87,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_14_4": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_14_4",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_14_4/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_14_4.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19027,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_14_4/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 70579,
+   "n": 64,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_1_3": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_1_3",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_1_3/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_1_3.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19043,
+  "tilt": [
+   -45.06,
+   44.93
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_1_3/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 70815,
+   "n": 46,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_53_7": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_53_7",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_53_7/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_53_7.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19135,
+  "tilt": [
+   -45.08,
+   44.91
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_53_7/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 72134,
+   "n": 56,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_80_8": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_80_8",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_80_8/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_80_8.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19279,
+  "tilt": [
+   -45.04,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_80_8/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 74212,
+   "n": 72,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_85_1": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_85_1",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_85_1/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_85_1.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19303,
+  "tilt": [
+   -45.04,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_85_1/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 74558,
+   "n": 46,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_86_9": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_86_9",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_86_9/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_86_9.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19315,
+  "tilt": [
+   -45.04,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_86_9/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 74735,
+   "n": 15,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_105_5": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_105_5",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_105_5/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_105_5.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 18955,
+  "tilt": [
+   -45.03,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_105_5/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 69549,
+   "n": 32,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_115_7": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_115_7",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_115_7/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_115_7.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 18999,
+  "tilt": [
+   -45.05,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_115_7/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 70184,
+   "n": 54,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_37_1": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_37_1",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_37_1/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_37_1.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19091,
+  "tilt": [
+   -45.06,
+   44.94
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_37_1/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 71505,
+   "n": 20,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_81_4": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_81_4",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_81_4/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_81_4.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19287,
+  "tilt": [
+   -45.04,
+   44.96
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_81_4/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 74329,
+   "n": 76,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_83_1": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_83_1",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_83_1/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_83_1.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19291,
+  "tilt": [
+   -45.05,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_83_1/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 74388,
+   "n": 67,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_87_7": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_87_7",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_87_7/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_87_7.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19331,
+  "tilt": [
+   -45.05,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_87_7/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 74970,
+   "n": 91,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_89_2": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_89_2",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_89_2/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_89_2.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19339,
+  "tilt": [
+   -45.05,
+   44.95
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_89_2/Reconstructions/VoxelSpacing4.990/Annotations/104/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 75088,
+   "n": 74,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10445_TS_98_4": {
+  "group": "czii",
+  "dataset": 10445,
+  "run": "TS_98_4",
+  "voxel": 10.012,
+  "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_98_4/Reconstructions/VoxelSpacing10.012/Tomograms/103/TS_98_4.mrc",
+  "bytes": 292119424.0,
+  "size_xyz": [
+   630,
+   630,
+   184
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 19407,
+  "tilt": [
+   -45.03,
+   44.97
+  ],
+  "tilt_axis": -96.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10445/TS_98_4/Reconstructions/VoxelSpacing4.990/Annotations/103/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 76064,
+   "n": 31,
+   "method": "hybrid",
+   "ann_vs": 4.99
+  }
+ },
+ "10426_tomo155": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo155",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo155/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo155.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21120,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo155/Reconstructions/VoxelSpacing8.660/Annotations/100/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 99668,
+   "n": 26,
+   "method": "manual",
+   "ann_vs": 8.66
+  }
+ },
+ "10426_tomo156": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo156",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo156/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo156.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21123,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo156/Reconstructions/VoxelSpacing8.660/Annotations/100/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 99670,
+   "n": 319,
+   "method": "manual",
+   "ann_vs": 8.66
+  }
+ },
+ "10426_tomo153": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo153",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo153/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo153.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21114,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo153/Reconstructions/VoxelSpacing8.660/Annotations/100/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 99664,
+   "n": 438,
+   "method": "manual",
+   "ann_vs": 8.66
+  }
+ },
+ "10426_tomo154": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo154",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo154/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo154.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21117,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo154/Reconstructions/VoxelSpacing8.660/Annotations/100/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 99666,
+   "n": 135,
+   "method": "manual",
+   "ann_vs": 8.66
+  }
+ },
+ "10426_tomo157": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo157",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo157/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo157.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21126,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo157/Reconstructions/VoxelSpacing8.660/Annotations/100/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 99672,
+   "n": 191,
+   "method": "manual",
+   "ann_vs": 8.66
+  }
+ },
+ "10426_tomo158": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo158",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo158/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo158.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21129,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo158/Reconstructions/VoxelSpacing8.660/Annotations/100/cytosolic_ribosome-1.0_point.ndjson",
+   "format": "ndjson",
+   "ann_id": 99674,
+   "n": 19,
+   "method": "manual",
+   "ann_vs": 8.66
+  }
+ },
+ "10426_tomo161": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo161",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo161/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo161.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21138,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": null
+ },
+ "10426_tomo164": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo164",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo164/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo164.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21144,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": null
+ },
+ "10426_tomo30": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo30",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo30/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo30.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21162,
+  "tilt": [
+   -50.0,
+   50.0
+  ],
+  "tilt_axis": 177.0,
+  "ann": null
+ },
+ "10426_tomo307": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo307",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo307/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo307.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21165,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": null
+ },
+ "10426_tomo34": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo34",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo34/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo34.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21180,
+  "tilt": [
+   -50.0,
+   50.0
+  ],
+  "tilt_axis": 177.0,
+  "ann": null
+ },
+ "10426_tomo4": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo4",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo4/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo4.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21195,
+  "tilt": [
+   -50.0,
+   50.0
+  ],
+  "tilt_axis": 177.0,
+  "ann": null
+ },
+ "10426_tomo43": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo43",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo43/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo43.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21207,
+  "tilt": [
+   -50.0,
+   49.99
+  ],
+  "tilt_axis": 177.0,
+  "ann": null
+ },
+ "10426_tomo47": {
+  "group": "cross",
+  "dataset": 10426,
+  "run": "tomo47",
+  "voxel": 8.66,
+  "url": "https://files.cryoetdataportal.cziscience.com/10426/tomo47/Reconstructions/VoxelSpacing8.660/Tomograms/100/tomo47.mrc",
+  "bytes": 2354689024.0,
+  "size_xyz": [
+   1022,
+   1440,
+   400
+  ],
+  "recon": "WBP",
+  "processing": "filtered",
+  "ctf": true,
+  "tomo_id": 21219,
+  "tilt": [
+   -50.0,
+   50.0
+  ],
+  "tilt_axis": 177.0,
+  "ann": null
+ },
+ "10003_TS_20": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_20",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_20/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_20.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 650,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_20/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1224,
+   "n": 242,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_88": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_88",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_88/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_88.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 695,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_88/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1269,
+   "n": 374,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_09": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_09",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_09/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_09.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 639,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_09/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1213,
+   "n": 247,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_24": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_24",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_24/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_24.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 654,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_24/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1228,
+   "n": 246,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_69": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_69",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_69/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_69.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 677,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_69/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1251,
+   "n": 349,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_75": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_75",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_75/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_75.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 683,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_75/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1257,
+   "n": 196,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_03": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_03",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_03/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_03.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 633,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_03/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1207,
+   "n": 320,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_05": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_05",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_05/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_05.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 635,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_05/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1209,
+   "n": 212,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_11": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_11",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_11/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_11.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 641,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_11/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1215,
+   "n": 221,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_17": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_17",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_17/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_17.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 647,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_17/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1221,
+   "n": 274,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_31": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_31",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_31/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_31.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 661,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_31/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1235,
+   "n": 363,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_43": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_43",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_43/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_43.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 673,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_43/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1247,
+   "n": 335,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_76": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_76",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_76/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_76.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 684,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_76/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1258,
+   "n": 243,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ },
+ "10003_TS_78": {
+  "group": "cross2",
+  "dataset": 10003,
+  "run": "TS_78",
+  "voxel": 6.802,
+  "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_78/Reconstructions/VoxelSpacing6.802/Tomograms/100/TS_78.mrc",
+  "bytes": 1550132224.0,
+  "size_xyz": [
+   928,
+   928,
+   450
+  ],
+  "recon": "Fourier_Space",
+  "processing": "raw",
+  "ctf": true,
+  "tomo_id": 686,
+  "tilt": [
+   -60.0,
+   60.0
+  ],
+  "tilt_axis": -5.0,
+  "ann": {
+   "url": "https://files.cryoetdataportal.cziscience.com/10003/TS_78/Reconstructions/VoxelSpacing6.802/Annotations/100/chloramphenicol_bound_70s_ribosome-1.0_orientedpoint.ndjson",
+   "format": "ndjson",
+   "ann_id": 1260,
+   "n": 330,
+   "method": "hybrid",
+   "ann_vs": 6.802,
+   "shape": "OrientedPoint"
+  }
+ }
+}

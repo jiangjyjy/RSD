@@ -1,0 +1,5 @@
+dose 0 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+dose 1 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+dose 2 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+dose 3 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+dose 4 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50

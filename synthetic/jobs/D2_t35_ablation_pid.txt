@@ -1,0 +1,5 @@
+t35 0 rsd_pid0,rsd_pid25,rsd_pid75,rsd_pid100,rsd_wce,rsd_noU
+t35 1 rsd_pid0,rsd_pid25,rsd_pid75,rsd_pid100,rsd_wce,rsd_noU
+t35 2 rsd_pid0,rsd_pid25,rsd_pid75,rsd_pid100,rsd_wce,rsd_noU
+t35 3 rsd_pid0,rsd_pid25,rsd_pid75,rsd_pid100,rsd_wce,rsd_noU
+t35 4 rsd_pid0,rsd_pid25,rsd_pid75,rsd_pid100,rsd_wce,rsd_noU

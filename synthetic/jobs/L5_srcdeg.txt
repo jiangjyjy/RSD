@@ -1,0 +1,11 @@
+dose 0 rsd_pid50+srcdeg,rsd_noU
+dose 1 rsd_pid50+srcdeg,rsd_noU
+dose 2 rsd_pid50+srcdeg,rsd_noU
+asym 0 rsd_pid50+srcdeg,rsd_noU
+asym 1 rsd_pid50+srcdeg,rsd_noU
+asym 2 rsd_pid50+srcdeg,rsd_noU
+t35 0 rsd_pid50+srcdeg
+t35 1 rsd_pid50+srcdeg
+t35 2 rsd_pid50+srcdeg
+t35 3 rsd_pid50+srcdeg
+t35 5 rsd_pid50+srcdeg

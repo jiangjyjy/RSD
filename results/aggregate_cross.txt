@@ -1,0 +1,21 @@
+
+=== cross: seeds [0, 1, 2, 3, 4]
+arm                      src           cross             dev         tgt TTA         dev TTA
+pre          0.667±0.269(n5) 0.113±0.043(n5) 0.163±0.069(n5) 0.120±0.045(n5) 0.180±0.067(n5)
+rsd          0.790±0.025(n5) 0.151±0.017(n5) 0.239±0.029(n5) 0.153±0.016(n5) 0.252±0.031(n5)
+mt           0.787±0.030(n5) 0.127±0.027(n5) 0.202±0.036(n5) 0.134±0.028(n5) 0.226±0.030(n5)
+sup          0.769±0.039(n5) 0.121±0.017(n5) 0.194±0.057(n5) 0.132±0.013(n5) 0.210±0.060(n5)
+rsd_boost    0.800±0.016(n5) 0.140±0.015(n5) 0.231±0.033(n5) 0.148±0.021(n5) 0.249±0.027(n5)
+rsd_noU      0.796±0.028(n5) 0.123±0.016(n5) 0.207±0.033(n5) 0.132±0.018(n5) 0.231±0.036(n5)
+-- paired: rsd minus baseline on target test (plain); mean d, sd, wins/n, t-test p, Wilcoxon p
+   vs pre          +0.0389 sd 0.0383 wins 5/5 p_t=0.086 p_w=0.062
+   vs mt           +0.0244 sd 0.0157 wins 5/5 p_t=0.026 p_w=0.062
+   vs sup          +0.0307 sd 0.0188 wins 5/5 p_t=0.022 p_w=0.062
+   vs rsd_boost    +0.0112 sd 0.0075 wins 5/5 p_t=0.029 p_w=0.062
+   vs rsd_noU      +0.0287 sd 0.0140 wins 5/5 p_t=0.010 p_w=0.062
+-- paired: rsd minus baseline on target test (tta); mean d, sd, wins/n, t-test p, Wilcoxon p
+   vs pre          +0.0329 sd 0.0382 wins 5/5 p_t=0.127 p_w=0.062
+   vs mt           +0.0190 sd 0.0201 wins 4/5 p_t=0.102 p_w=0.125
+   vs sup          +0.0217 sd 0.0109 wins 5/5 p_t=0.011 p_w=0.062
+   vs rsd_boost    +0.0048 sd 0.0112 wins 3/5 p_t=0.394 p_w=0.312
+   vs rsd_noU      +0.0209 sd 0.0146 wins 5/5 p_t=0.033 p_w=0.062

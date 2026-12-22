@@ -1,0 +1,132 @@
+{
+ "czii": {
+  "source_train": [
+   "TS_101_5",
+   "TS_112_6",
+   "TS_27_7",
+   "TS_31_8",
+   "TS_58_9",
+   "TS_65_4",
+   "TS_65_9",
+   "TS_68_4",
+   "TS_6_4",
+   "TS_71_7",
+   "TS_76_8",
+   "TS_87_4",
+   "TS_91_7",
+   "TS_94_5",
+   "TS_96_9",
+   "TS_99_9"
+  ],
+  "source_dev": [
+   "TS_109_5",
+   "TS_45_1"
+  ],
+  "unlabeled": [
+   "TS_105_5",
+   "TS_115_7",
+   "TS_37_1",
+   "TS_81_4",
+   "TS_83_1",
+   "TS_87_7",
+   "TS_89_2",
+   "TS_98_4"
+  ],
+  "target_dev": [
+   "TS_30_2",
+   "TS_74_3"
+  ],
+  "target_test": [
+   "TS_109_3",
+   "TS_13_9",
+   "TS_14_4",
+   "TS_1_3",
+   "TS_53_7",
+   "TS_80_8",
+   "TS_85_1",
+   "TS_86_9"
+  ]
+ },
+ "cross": {
+  "target_dev": [
+   "tomo155",
+   "tomo156"
+  ],
+  "target_test": [
+   "tomo153",
+   "tomo154",
+   "tomo157",
+   "tomo158"
+  ],
+  "unlabeled": [
+   "tomo161",
+   "tomo164",
+   "tomo30",
+   "tomo307",
+   "tomo34",
+   "tomo4",
+   "tomo43",
+   "tomo47"
+  ]
+ },
+ "rule": "CZII pool = Portal datasets 10440+10445 (deposition 10310, ground-truth ribosome points); names sorted, numpy default_rng(0).permutation, first 36 used: 16 source_train, 2 source_dev, 8 unlabeled, 2 target_dev, 8 target_test. Cross (10426): 6 manually annotated runs sorted + default_rng(0) permutation: 2 dev, 4 test; unlabeled = first 8 of the permuted non-annotated runs (their automated annotations are never read).",
+ "cross2": {
+  "target_dev": [
+   "TS_20",
+   "TS_88"
+  ],
+  "target_test": [
+   "TS_09",
+   "TS_24",
+   "TS_69",
+   "TS_75"
+  ],
+  "unlabeled": [
+   "TS_03",
+   "TS_05",
+   "TS_11",
+   "TS_17",
+   "TS_31",
+   "TS_43",
+   "TS_76",
+   "TS_78"
+  ]
+ },
+ "rule_cross2": "Cross2 (10003): annotated runs sorted + default_rng(0) permutation: first 2 dev, next 4 test, next 8 unlabeled (annotations of the unlabeled runs are never read).",
+ "cross3": {
+  "target_dev": [
+   "TS_0005",
+   "TS_0007"
+  ],
+  "target_test": [
+   "TS_0003",
+   "TS_0004",
+   "TS_0006",
+   "TS_0008"
+  ],
+  "unlabeled": [
+   "TS_0001",
+   "TS_0002",
+   "TS_0009",
+   "TS_0010"
+  ]
+ },
+ "cross4": {
+  "target_dev": [
+   "TS_030",
+   "TS_037"
+  ],
+  "target_test": [
+   "TS_028",
+   "TS_029",
+   "TS_034",
+   "TS_041"
+  ],
+  "unlabeled": [
+   "TS_026",
+   "TS_027",
+   "TS_043",
+   "TS_045"
+  ]
+ }
+}

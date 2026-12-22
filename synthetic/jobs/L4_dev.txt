@@ -1,0 +1,3 @@
+t35 0 rsd_pid50+lam3,rsd_pid50+phi,rsd_pid50+conf
+t35 1 rsd_pid50+lam3,rsd_pid50+phi,rsd_pid50+conf
+t35 2 rsd_pid50+lam3,rsd_pid50+phi,rsd_pid50+conf

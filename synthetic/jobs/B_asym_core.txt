@@ -1,0 +1,5 @@
+asym 0 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+asym 1 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+asym 2 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+asym 3 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
+asym 4 pre,sup,mt,fixmatch,entmin,tent,rsd_pid50
