@@ -119,7 +119,7 @@ def main(tag):
                          "(`noise_sd_estimate` fallback, no odd/even halves available) gives 0.85 of the volume s.d., "
                          "which it overestimates, and 3x that noise leaves the ribosomes undetectable for every model that "
                          "was not trained on noisy labeled data. Only the arms with the degraded supervised term "
-                         "(rsd_boost, rsd_noU) recover, as in the synthetic study (paper Table 4).")
+                         "(rsd_boost, rsd_noU) recover, as in the synthetic study (paper Table 8).")
     try:
         weak = []
         for f in sorted(glob.glob(os.path.join(ROOT, "runs", "pre", "seed*", "srcdev.json"))):

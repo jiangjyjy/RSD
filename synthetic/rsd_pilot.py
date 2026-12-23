@@ -123,7 +123,7 @@ def rsd_pair(rng, pe, p_id=0.0):
     if rng.random() < p_id:
         th, sig = 35.0, 0.0                               # identity degradation (a' = a)
     F = np.fft.fftn(u) + np.fft.fftn(rng.normal(0, sig, u.shape))
-    d = std(np.real(np.fft.ifftn(F * P.wedge(th))))      # exact degradation (Lemma 1)
+    d = std(np.real(np.fft.ifftn(F * P.wedge(th))))      # exact degradation (Lemma 3.4)
     sl = crop_slices(rng)
     uc = np.ascontiguousarray(u[sl])
     views = jnp.stack([np.ascontiguousarray(klein(uc, k)) for k in range(4)])

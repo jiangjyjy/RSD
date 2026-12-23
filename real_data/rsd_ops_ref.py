@@ -64,7 +64,7 @@ def noise_sd_estimate(v=None, odd=None, even=None):
     return float(np.sqrt(np.mean(np.abs(F[sel]) ** 2) / s.size))
 
 
-# ----------------------------------------------------------------------------------------------- Lemma 1
+# ----------------------------------------------------------------------------------------------- Lemma 3.4
 
 
 def degrade(v, lo_dst, hi_dst, extra_sd, rng, bfac_extra=0.0):

@@ -86,7 +86,7 @@ DEV_SEED = {"t35": 235, "asym": 270, "dose": 280}   # labeled target dev sets: u
 
 
 def deg_sample(scen, rng):
-    """Draw a less-informative acquisition a' <= a for the target of a scenario (Lemma 1)."""
+    """Draw a less-informative acquisition a' <= a for the target of a scenario (Lemma 3.4)."""
     if scen == "t35":
         th = rng.uniform(25, 35); return (-th, th), rng.uniform(0, 0.5)
     if scen == "asym":

@@ -81,7 +81,7 @@ def teacher_average(predict, u):
     return torch.stack([klein(predict(klein(u, k)), k) for k in range(4)]).mean(0)
 
 
-# --------------------------------------------------------------------------------------------- Lemma 1
+# --------------------------------------------------------------------------------------------- Lemma 3.4
 
 def _torch_gen(rng, device):
     if isinstance(rng, torch.Generator):
