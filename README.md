@@ -23,12 +23,12 @@ RSD adapts a particle picker for cryo-electron tomography from labeled source to
 | Idea | What it means here |
 |---|---|
 | **Realizable views** | The 90° rotations common in cryo-ET pipelines turn the missing wedge sideways and give volumes no microscope records. RSD only narrows the tilt range, adds noise inside the measured support, and applies the four half-turns that map a slab to itself. |
-| **Information ordering** | The teacher always sees at least as much as the student. For a fixed teacher, this gives the student unbiased targets that do not amplify the teacher's errors. |
+| **Information ordering** | The teacher always sees at least as much as the student. An optimal teacher then gives the student the right targets, and a fixed imperfect teacher passes on its errors without enlarging them. Swapping the two roles can bias the student. |
 | **Exact operators** | Degrading a ±60° tomogram to ±45° is an exact sample of a ±45° acquisition under the forward model, computed with one FFT. |
 
 ## Results
 
-Target average precision (AP), radius 3.75 voxels at 20 Å, trained on labeled CZII phantoms. Mean over ten seeds (10426, 10003) or five seeds (10001, 10000). Best mean in bold.
+Target average precision (AP), radius 3.75 voxels at 20 Å, trained on labeled CZII phantoms. Mean over ten seeds (10426, 10003) or five seeds (10001, 10000). Best mean in bold. 10003, 10001 and 10000 were first spectrally matched to the source with a label-free filter; on the raw 10003 volumes every method has a mean AP of at most 0.001.
 
 | Method | 10426 | 10003 | 10001 | 10000 |
 |---|---|---|---|---|
@@ -44,9 +44,11 @@ Target average precision (AP), radius 3.75 voxels at 20 Å, trained on labeled C
 
 What the ablations say:
 
-- **The ordering matters on three of the four targets.** Reversing teacher and student drops AP from 0.241 to 0.020 (10003), 0.193 to 0.042 (10001) and 0.279 to 0.059 (10000). On 10426 it makes no difference, and the best methods there are close.
-- **Realizability of the student's views brought no gain.** Cube rotations with the support re-imposed beat RSD on 10003, 10001 and 10000.
-- **RSD without the stronger degradation is ahead of Mean Teacher on average, but not significantly** after correction. RSD-boost degrades the student more strongly.
+- **The ordering matters on three of the four targets.** Reversing teacher and student drops AP from 0.241 to 0.020 (10003), 0.193 to 0.042 (10001) and 0.279 to 0.059 (10000). On 10426 reversal does no harm, and the best methods there are close.
+- **Realizability of the student's views brought no gain.** Cube rotations with the support re-imposed, which no microscope could record, beat RSD on 10003, 10001 and 10000. On 10003 they give the highest AP of all (0.424).
+- **RSD without the stronger degradation is ahead of Mean Teacher on average, but not significantly** after correction. RSD-boost, which degrades the student more strongly, is ahead of Mean Teacher in every seed on 10003, 10001 and 10000.
+- **RSD-boost is less robust to a weak source model.** In the simulated ±35° shift, the weak source model of seed 4 left it at an AP of 0.149, whereas RSD recovered to 0.745.
+- **Collapse shows without labels.** Entropy minimization and the TENT-style method end up with fewer peaks than there are ribosomes. Counting peaks on unlabeled tomograms reveals this.
 - **Spectral matching is not always useful.** 10003 needs it; on 10001 it lowers the source model's development AP. Test it on a development set first.
 
 ## Installation
